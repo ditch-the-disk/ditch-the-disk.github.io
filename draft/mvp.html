@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ditch the Disk MVP</title>
-<meta name="description" content="A proposed minimum viable product and pledge for the CMS Health Tech Ecosystem Diagnostic Imaging (Ditch the Disk) workgroup.">
+<meta name="description" content="The pledge and proposed minimum viable product for the CMS Health Tech Ecosystem Diagnostic Imaging (Ditch the Disk) workgroup.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Spectral:wght@600&display=swap">
@@ -190,16 +190,16 @@
 <div class="wrap">
 <header class="doc">
   <p class="kicker">CMS Health Tech Ecosystem · Diagnostic Imaging Workgroup</p>
-  <h1>Ditch the Disk: proposed MVP and pledge</h1>
-  <p class="abstract">A proposal for what organizations in the Ditch the Disk workgroup would pledge to build this fall, and how they would test it together.</p>
+  <h1>Ditch the Disk: pledge and proposed MVP</h1>
+  <p class="abstract">A proposal for what organizations in the Ditch the Disk workgroup pledge to build and how they will test it together.</p>
   <nav class="toc" aria-label="Sections">
-    <a href="#background">Background</a><a href="#pledge">Proposed pledge</a><a href="#principles">Principles</a><a href="#requirements">Requirements by role</a><a href="#participants">Taking part</a><a href="#glossary">Glossary</a>
+    <a href="#background">Background</a><a href="#pledge">Pledge</a><a href="#principles">Principles</a><a href="#requirements">Requirements by role</a><a href="#participants">Taking part</a><a href="#glossary">Glossary</a>
   </nav>
 </header>
 
 <div class="bg" id="background">
 <h2>Background</h2>
-<p>The Centers for Medicare &amp; Medicaid Services (CMS) runs the Health Tech Ecosystem, a voluntary pledge program. In July 2026 CMS launched its Diagnostic Imaging workgroup, known as Ditch the Disk, with an <a href="https://www.cms.gov/initiatives/health-technology-ecosystem/overview/early-adopters-all-pledgees/additional-use-case/additional-use-case-diagnostic-imaging-workgroup-ditch-disk" target="_blank" rel="noopener">initial draft pledge</a>: <button type="button" class="term" data-term="def-full-fidelity" aria-expanded="false">full-fidelity</button> images for patient access, treatment, and payment. The workgroup is writing the actual pledge, with enough detail to build and test, by November 1.</p>
+<p>The Centers for Medicare &amp; Medicaid Services (CMS) runs the Health Tech Ecosystem, a voluntary pledge program. In July 2026 CMS launched its Diagnostic Imaging workgroup, known as Ditch the Disk, with an <a href="https://www.cms.gov/initiatives/health-technology-ecosystem/overview/early-adopters-all-pledgees/additional-use-case/additional-use-case-diagnostic-imaging-workgroup-ditch-disk" target="_blank" rel="noopener">initial draft pledge</a>: <button type="button" class="term" data-term="def-full-fidelity" aria-expanded="false">full-fidelity</button> images for patient access, treatment, and payment. The workgroup settled the pledge in early November and is finalizing the MVP scope at the beginning of December so participants can start bringing test systems online ahead of January 2027.</p>
 <p>Patients and clinicians can already connect apps to many hospitals and access clinical records through standard APIs, while standalone imaging centers often run their own portals or systems. Diagnostic images, however, usually live in separate imaging systems that external apps and outside care teams cannot easily reach, so clinicians who need outside images often wait for a CD or request them by phone and fax. In a kickoff survey of 22 participating organizations, 80% reported that physical CDs and DVDs remain a primary way images move.</p>
 <p>SMART Imaging Access is a specification for exposing diagnostic imaging through a single standard API surface. It combines SMART on FHIR for sign-in and permission, FHIR for study discovery, and DICOMweb for medical images. Whether a patient is pulling their own scans into an app, a clinician is using an app at the point of care, or another provider is retrieving prior scans for treatment, the imaging server works the same way. The <a href="https://build.fhir.org/ig/argonautproject/smart-imaging/" target="_blank" rel="noopener">current draft</a> is an active project at HL7, the standards organization that publishes FHIR.</p>
 <figure>
@@ -245,8 +245,8 @@
 </figure>
 </div>
 
-<h2 id="pledge">Proposed pledge</h2>
-<p>We propose a minimum viable product, or MVP: the smallest set of capabilities that lets patients and care teams get full-fidelity images without a disc. The pledge below says what each participant commits to for the roles it plays, and would replace the initial draft that CMS published at launch. The sections after it spell out the requirements for each role and how they can be tested.</p>
+<h2 id="pledge">Pledge</h2>
+<p>We propose a minimum viable product, or MVP: the smallest set of capabilities that lets patients and care teams get full-fidelity images without a disc. The pledge below says what each participant commits to for the roles it plays, replacing the initial draft that CMS published at launch. The sections after it spell out the requirements for each role and how they can be tested.</p>
 <div class="pledge">
   <p id="pledge-purpose">We pledge to make <button type="button" class="term" data-term="def-full-fidelity" aria-expanded="false">full-fidelity</button> diagnostic images available electronically for patient access, treatment, and other permitted uses—replacing physical CDs and DVDs so patients and the care teams treating them can get and share images without friction.</p>
   <p id="pledge-standards">We will use standards-based APIs (for example, FHIR and DICOMweb as profiled in SMART Imaging Access). Patients can get their images in any app they choose—signing in directly with a provider or through CMS-aligned networks and digital identity credentials—and clinicians can use the same interface in their own apps and to pull outside studies for care.</p>
@@ -377,9 +377,9 @@
 <p>Testing the software does not require a health system. A basic test needs one client, one authorization server, and one imaging server, running on synthetic patients and studies in a vendor's sandbox. The specification's open-source reference software runs a public test server at <a href="https://imaging.argo.run" target="_blank" rel="noopener">imaging.argo.run</a> that can stand in for any of these roles, and it will be updated before testing starts.</p>
 <p>Testing fits into this timeline:</p>
 <ul class="timeline">
-  <li><b>November 1</b><span>Pledge agreed, and participants named for each role.</span></li>
-  <li><b>November and December</b><span>Vendors bring their parts online in their own sandboxes and test against the public test server.</span></li>
-  <li><b>January 2027</b><span>Vendors test against each other's sandboxes in the scenarios below, including at a virtual connectathon.</span></li>
+  <li><b>Early December 2026</b><span>MVP scope finalized, and participants confirm which roles they will bring to sandbox testing.</span></li>
+  <li><b>December 2026</b><span>A short ramp-up window: vendors start bringing their parts online in sandboxes and testing against the public test server.</span></li>
+  <li><b>January 2027</b><span>Target start for cross-vendor testing against each other's sandboxes in the scenarios below, including at a virtual connectathon.</span></li>
   <li><b>Early 2027</b><span>Health systems set up tested scenarios in their own test environments, with their own configuration and access rules, then make images available to real patients.</span></li>
   <li><b>May 2027</b><span>HL7 consensus vote on SMART Imaging Access, including changes from testing.</span></li>
 </ul>
@@ -539,7 +539,7 @@
 })();
 </script>
 
-<footer>Draft proposal, October 2026, for the CMS Health Tech Ecosystem Diagnostic Imaging workgroup, which meets every other Tuesday at 4 pm Eastern and continues discussion on the Health Tech Ecosystem Slack. Based on the SMART Imaging Access draft of September 23, 2026.</footer>
+<footer>Draft proposal, updated December 2026, for the CMS Health Tech Ecosystem Diagnostic Imaging workgroup, which meets every other Tuesday at 4 pm Eastern and continues discussion on the Health Tech Ecosystem Slack. Based on the SMART Imaging Access draft specification.</footer>
 </div>
 <script>
 (function(){
