@@ -175,7 +175,10 @@
   .role p.what { margin: 0 0 10px; color: var(--ink-2); font-size: 15.5px; }
 
   .done { margin-top: 20px; padding: 22px 24px; border-radius: 10px; background: var(--ink); color: var(--paper); }
-  .done p { font-family: var(--serif); font-size: 20px; line-height: 1.35; margin: 0 0 8px; max-width: none; }
+  .done p { font-family: var(--serif); font-size: 20px; line-height: 1.35; margin: 0 0 12px; max-width: none; }
+  .done ul { margin: 0; padding-left: 20px; max-width: none; font-size: 15.5px; line-height: 1.5; }
+  .done li { margin: 0 0 6px; }
+  .done li:last-child { margin-bottom: 0; }
   .note { font-size: 15px; color: var(--ink-2); border-left: 3px solid var(--line); padding-left: 12px; }
 
   dl.gloss { display: grid; grid-template-columns: 190px 1fr; gap: 10px 18px; font-size: 15px; margin: 14px 0; }
@@ -385,7 +388,12 @@
 </ul>
 <p>The first round needs two or three each of authorization servers, imaging servers, and image archives, and three or four clients. Three to five health systems would follow as providers.</p>
 <div class="done">
-  <p>Testing succeeds when a patient's app downloads a full study after one sign-in, a clinician's app accesses studies at the point of care, and a referral service at another organization downloads a permitted study for treatment—all through the same standard imaging server without a CD or a phone call.</p>
+  <p>Participants can start with whichever path fits their role—all using the same standard imaging server interface:</p>
+  <ul>
+    <li><b>Patient access:</b> A patient approves an app through an authorization server, and the client discovers and downloads a full-fidelity study from the imaging server.</li>
+    <li><b>Point-of-care clinician access:</b> A clinician launches an app within their organization, authorized through the local authorization server, to retrieve studies from the imaging server.</li>
+    <li><b>Cross-organization treatment:</b> A pre-authorized client at another organization retrieves a permitted study for treatment directly from the imaging server, without an end-user sign-in at the source site.</li>
+  </ul>
 </div>
 <h3 id="scenarios">Reference environment and deployment scenarios</h3>
 <p>The first tab shows the reference environment that every vendor can test against. The others show deployment scenarios. Each box in a scenario names example organizations, and any example can be paired with any example in the other boxes.</p>
